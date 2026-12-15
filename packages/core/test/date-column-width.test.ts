@@ -1,5 +1,5 @@
 import { strFromU8, unzipSync } from "fflate";
-import { describe, expect, it } from "vitest";
+import { describe, expect, it } from "vite-plus/test";
 import { createExcelSchema, createWorkbook, createWorkbookStream } from "../src";
 import { estimateNumberFormatWidth, measurePrimitiveValue } from "../src/planner/metrics";
 
