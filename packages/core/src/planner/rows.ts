@@ -1018,13 +1018,11 @@ export function planRows<T extends object>(
 
       if (typeof column.width !== "number") {
         const currentWidth = stats.columnWidths.get(column.id) ?? 0;
-        if (
-          !(
-            typeof column.maxWidth === "number" &&
-            currentWidth === column.maxWidth &&
-            (typeof column.minWidth !== "number" || column.maxWidth >= column.minWidth)
-          )
-        ) {
+        if (!(
+          typeof column.maxWidth === "number" &&
+          currentWidth === column.maxWidth &&
+          (typeof column.minWidth !== "number" || column.maxWidth >= column.minWidth)
+        )) {
           const paddingWidth = columnPaddingWidths[columnIndex]!;
           const numFmt = columnNumFmts[columnIndex];
           let measuredWidth = 0;
